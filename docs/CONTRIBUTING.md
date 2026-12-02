@@ -54,8 +54,8 @@ advice.
 
 - New code should follow the tidyverse [style
   guide](https://style.tidyverse.org). You can use
-  [Air](https://posit-dev.github.io/air/) to apply this style, but
-  please don’t restyle code that has nothing to do with your PR.
+  [styler](https://styler.r-lib.org/) to apply this style, but please
+  don’t restyle code that has nothing to do with your PR.
 
 - We use [roxygen2](https://cran.r-project.org/package=roxygen2), with
   [Markdown
@@ -65,10 +65,3 @@ advice.
 - We use [testthat](https://cran.r-project.org/package=testthat) for
   unit tests. Contributions with test cases included are easier to
   accept.
-
-## Code of Conduct
-
-Please note that the tools4watlas project is released with a
-[Contributor Code of
-Conduct](https://allertbijleveld.github.io/tools4watlas/CODE_OF_CONDUCT.md).
-By contributing to this project you agree to abide by its terms.
